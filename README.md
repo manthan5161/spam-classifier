@@ -1,16 +1,15 @@
-# Spam Classifier
+# Portfolio Projects
 
-This project detects spam messages using Machine Learning.
+This repository contains two independent projects.
 
-## Tech Used
-- Python
-- Pandas
-- Scikit-learn
+## Business Analyst: Customer Churn Analysis
 
-## Example
-Input: "Win a free iPhone"
-Output: Spam 🚨
+A synthetic Q3 churn case study using SQL and Excel, with a reproducible dataset, KPI workbook, and recommendations.
 
-## Other portfolio project
+[Open the Business Analyst project](business-analyst/README.md)
 
-- [Customer Churn Analysis](customer-churn-analysis/README.md) — a synthetic Q3 2026 churn case study using SQL and Excel.
+## Spam Classifier
+
+A small Python machine-learning demo that classifies sample text as spam or not spam.
+
+[Open the Spam Classifier project](spam-classifier/README.md)
