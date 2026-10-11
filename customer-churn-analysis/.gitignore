@@ -1,0 +1,5 @@
+# Local analysis outputs
+*.db
+*.sqlite
+__pycache__/
+*.py[cod]
